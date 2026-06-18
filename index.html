@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinta Skincare | Pancarkan Cantikmu</title>
+    
+    <!-- Memanggil Tailwind CSS dari CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Menghubungkan file CSS kustom -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-rose-50 text-gray-800 font-sans antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold text-rose-600 tracking-tight">Sinta.</h1>
+            <ul class="flex space-x-6 text-sm font-semibold text-gray-600">
+                <li><a href="#" class="hover:text-rose-500 transition">Beranda</a></li>
+                <li><a href="#produk" class="hover:text-rose-500 transition">Produk</a></li>
+                <li><a href="#tentang" class="hover:text-rose-500 transition">Tentang Kami</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="text-center py-24 bg-gradient-to-b from-rose-100 to-rose-50">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Pancarkan Kecantikan Alamimu</h2>
+            <p class="text-lg text-gray-600 mb-8">Rangkaian perawatan kulit berbahan dasar alami dari Sinta Skincare untuk kulit sehat, cerah, dan terawat setiap hari.</p>
+            <a href="#produk" class="bg-rose-500 text-white px-8 py-3 rounded-full font-semibold hover:bg-rose-600 transition shadow-lg hover:shadow-rose-300">Belanja Sekarang</a>
+        </div>
+    </header>
+
+    <!-- Bagian Produk -->
+    <section id="produk" class="py-20 px-4 max-w-6xl mx-auto">
+        <h3 class="text-3xl font-bold text-center mb-12 text-gray-800">Produk Unggulan <span class="text-rose-500">Sinta</span></h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Produk 1 -->
+            <div class="product-card bg-white p-6 rounded-2xl shadow-sm border border-rose-100 text-center cursor-pointer">
+                <div class="w-32 h-32 bg-rose-50 rounded-full mx-auto mb-6 flex items-center justify-center text-rose-300 font-medium">Gambar Serum</div>
+                <h4 class="text-xl font-bold mb-2">Radiance Serum</h4>
+                <p class="text-gray-500 text-sm mb-6">Serum pencerah dengan ekstrak Vitamin C dan Niacinamide.</p>
+                <button class="w-full bg-rose-100 text-rose-600 font-semibold py-2 rounded-lg hover:bg-rose-200 transition">Lihat Detail</button>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="product-card bg-white p-6 rounded-2xl shadow-sm border border-rose-100 text-center cursor-pointer">
+                <div class="w-32 h-32 bg-rose-50 rounded-full mx-auto mb-6 flex items-center justify-center text-rose-300 font-medium">Gambar Toner</div>
+                <h4 class="text-xl font-bold mb-2">Hydrating Toner</h4>
+                <p class="text-gray-500 text-sm mb-6">Menyegarkan dan menyeimbangkan pH kulit setelah mencuci wajah.</p>
+                <button class="w-full bg-rose-100 text-rose-600 font-semibold py-2 rounded-lg hover:bg-rose-200 transition">Lihat Detail</button>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="product-card bg-white p-6 rounded-2xl shadow-sm border border-rose-100 text-center cursor-pointer">
+                <div class="w-32 h-32 bg-rose-50 rounded-full mx-auto mb-6 flex items-center justify-center text-rose-300 font-medium">Gambar Krim</div>
+                <h4 class="text-xl font-bold mb-2">Moisture Lock Cream</h4>
+                <p class="text-gray-500 text-sm mb-6">Krim pelembap intensif untuk menjaga kelembapan hingga 24 jam.</p>
+                <button class="w-full bg-rose-100 text-rose-600 font-semibold py-2 rounded-lg hover:bg-rose-200 transition">Lihat Detail</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-8 border-t border-rose-100 text-center mt-10">
+        <h2 class="text-2xl font-bold text-rose-600 mb-2">Sinta.</h2>
+        <p class="text-gray-500 text-sm">&copy; 2026 Sinta Skincare. Semua Hak Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
